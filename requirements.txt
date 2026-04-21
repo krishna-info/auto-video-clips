@@ -1,0 +1,9 @@
+faster-whisper
+typer
+pysrt
+rapidfuzz
+pyyaml
+python-dotenv
+mediapipe
+opencv-python
+tqdm

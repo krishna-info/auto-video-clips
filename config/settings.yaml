@@ -1,0 +1,10 @@
+clip:
+  min_duration: 8
+  max_duration: 18
+  pre_buffer: 1.5
+  post_buffer: 6
+
+keywords:
+  objection: ["not interested", "busy", "no"]
+  money: ["$", "price", "bucks"]
+  authority: ["you have to", "this is why"]

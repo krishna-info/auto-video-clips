@@ -1,0 +1,39 @@
+# Progress Log
+
+## Phase 1: Foundation & Setup
+- [x] Task 1.1: Project Scaffolding (Directories created, requirements.txt initialized)
+- [x] Task 1.2: Configuration System (settings.yaml and config_loader.py implemented)
+- [x] Task 1.3: Environment Validation (scripts/env_check.py implemented and verified)
+
+## Phase 2: Transcription & Ingestion
+- [x] Task 2.1: File Ingestion (scripts/ingestion.py implemented with UUID-based job tracking)
+- [x] Task 2.2: Whisper Integration (scripts/transcription.py implemented with caching)
+- [x] Task 2.3: Segment Parser (scripts/parser.py implemented for transcript normalization)
+
+## Phase 3: Moment Detection Logic
+- [x] Task 3.1: Keyword Matcher (scripts/detector.py implemented with fuzzy matching)
+- [x] Task 3.2: Scoring Heuristics (MomentScorer implemented with punchy duration bonuses)
+- [x] Task 3.3: Clip Windowing (scripts/windowing.py implemented with boundary clamping)
+
+## Phase 4: Video Processing (FFmpeg)
+- [x] Task 4.1: Cutting Utility (scripts/processor.py implemented for precise time-based cutting)
+- [x] Task 4.2: Visual Formatting (scripts/processor.py updated with 9:16 vertical cropping)
+- [x] Task 4.3: Silence Trimming (scripts/processor.py integrated with FFmpeg silencedetect)
+
+## Phase 5: Subtitles & Export
+- [x] Task 5.1: SRT Generation (scripts/subtitles.py implemented with relative mapping logic)
+- [x] Task 5.2: Output Organization (scripts/exporter.py implemented for naming and run-logs)
+
+## Phase 6: CLI & Batch Processing
+- [x] Task 6.1: Typer CLI Implementation (main.py implemented with full pipeline orchestration)
+- [x] Task 6.2: Error Handling & Robustness (Environment validation and disk checks integrated)
+
+
+## Phase 7: Selective Face Blurring (Advanced)
+- [x] Task 7.1: Face Profile Extraction (Implemented FaceEngine for unique face detection and grid generation)
+- [x] Task 7.2: Person Selection Logic (Added scan-faces command and --blur option to main.py)
+- [x] Task 7.3: Tracking & Temporal Smoothing (Implemented track_faces with EMA smoothing and ID matching in FaceEngine)
+- [x] Task 7.4: Dynamic Blur FFmpeg Filter (Implemented apply_face_blur and integrated with main pipeline)
+
+----------
+ralph-done-tdi63
